@@ -1,103 +1,85 @@
 {
-  "Generated At": "2026-11-27 13:33:26",
+  "Generated At": "2026-11-30 13:46:28",
   "Stocks": [
     {
-      "Name": "TATASTEEL",
-      "Symbol": "TATASTEEL.NS",
-      "Price": 163.94,
-      "Decision": "SELL",
-      "Bias": "Bearish",
-      "Confidence": 80.0,
-      "ATR": 6.11,
-      "Candle Pattern": "Shooting Star"
-    },
-    {
-      "Name": "HDFCBANK",
-      "Symbol": "HDFCBANK.NS",
-      "Price": 857.25,
+      "Name": "HEROMOTOCO",
+      "Symbol": "HEROMOTOCO.NS",
+      "Price": 5732.0,
       "Decision": "BUY",
       "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": 21.97,
-      "Candle Pattern": "Doji"
-    },
-    {
-      "Name": "HINDUNILVR",
-      "Symbol": "HINDUNILVR.NS",
-      "Price": 2117.2,
-      "Decision": "BUY",
-      "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": 46.71,
-      "Candle Pattern": "No Pattern"
+      "Confidence": 90.0,
+      "ATR": 149.04,
+      "Candle Pattern": "Hammer"
     },
     {
       "Name": "ITC",
       "Symbol": "ITC.NS",
-      "Price": 304.7,
+      "Price": 310.55,
       "Decision": "BUY",
       "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": 6.84,
+      "Confidence": 80.0,
+      "ATR": 6.81,
+      "Candle Pattern": "Bullish Engulfing"
+    },
+    {
+      "Name": "ADANIENT",
+      "Symbol": "ADANIENT.NS",
+      "Price": 2639.1,
+      "Decision": "SELL",
+      "Bias": "Bearish",
+      "Confidence": 70.0,
+      "ATR": 71.59,
+      "Candle Pattern": "Shooting Star"
+    },
+    {
+      "Name": "CIPLA",
+      "Symbol": "CIPLA.NS",
+      "Price": 1455.3,
+      "Decision": "BUY",
+      "Bias": "Bullish",
+      "Confidence": 70.0,
+      "ATR": 27.66,
       "Candle Pattern": "No Pattern"
     },
     {
-      "Name": "SBIN",
-      "Symbol": "SBIN.NS",
-      "Price": 1123.9,
+      "Name": "EICHERMOT",
+      "Symbol": "EICHERMOT.NS",
+      "Price": 8070.0,
       "Decision": "BUY",
       "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": 28.39,
+      "Confidence": 70.0,
+      "ATR": 222.21,
       "Candle Pattern": "No Pattern"
     },
     {
       "Name": "KOTAKBANK",
       "Symbol": "KOTAKBANK.NS",
-      "Price": 500.0,
+      "Price": 511.55,
       "Decision": "BUY",
       "Bias": "Bullish",
       "Confidence": 60.0,
-      "ATR": 11.27,
+      "ATR": 11.36,
       "Candle Pattern": "No Pattern"
     }
   ],
   "Options": [
     {
-      "Name": "NIFTY 50",
-      "Bias": "Bullish",
-      "Decision": "NO TRADE",
-      "Confidence": 28.0,
-      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 28.0% is below the 60% threshold."
-    },
-    {
       "Name": "BANK NIFTY",
       "Bias": "Bullish",
       "Decision": "NO TRADE",
-      "Confidence": 28.0,
-      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 28.0% is below the 60% threshold."
+      "Confidence": 42.0,
+      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 42.0% is below the 60% threshold."
+    },
+    {
+      "Name": "NIFTY 50",
+      "Bias": "Bullish",
+      "Decision": "NO TRADE",
+      "Confidence": 14.0,
+      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 14.0% is below the 60% threshold."
     }
   ],
   "News": {
-    "TATASTEEL": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HDFCBANK": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HINDUNILVR": {
+    "HEROMOTOCO": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -107,6 +89,17 @@
       "Confidence": 0.0
     },
     "ITC": {
+      "Headlines": [
+        "ITC Share Price Live Updates: ITC Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "ADANIENT": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -115,7 +108,18 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "SBIN": {
+    "CIPLA": {
+      "Headlines": [
+        "Cipla Share Price Highlights: Cipla Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "EICHERMOT": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -153,6 +157,33 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
+    "HINDUNILVR": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "SUNPHARMA": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "NTPC": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
     "POWERGRID": {
       "Headlines": [],
       "Positive": 0,
@@ -162,7 +193,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "M&M": {
+    "BAJAJFINSV": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -180,22 +211,22 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "CIPLA": {
-      "Headlines": [
-        "Cipla Share Price Highlights: Cipla Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "DIVISLAB": {
+    "DRREDDY": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
       "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "GRASIM": {
+      "Headlines": [
+        "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -209,7 +240,18 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ADANIPORTS": {
+    "UPL": {
+      "Headlines": [
+        "UPL Share Price Highlights: UPL Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "SHREECEM": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -223,6 +265,145 @@
       "Positive": 0,
       "Negative": 0,
       "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "HDFCBANK": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "SBIN": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BAJFINANCE": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "ONGC": {
+      "Headlines": [
+        "ONGC Share Price Highlights: ONGC Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "M&M": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "TATASTEEL": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "HDFCLIFE": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "DIVISLAB": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "INFY": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "ASIANPAINT": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "HCLTECH": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "NESTLEIND": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "COALINDIA": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BPCL": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "TCS": {
+      "Headlines": [
+        "TCS Share Price Highlights: TCS Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -245,147 +426,11 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "BAJFINANCE": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "SUNPHARMA": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "ONGC": {
-      "Headlines": [
-        "ONGC Share Price Highlights: ONGC Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "ADANIENT": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "COALINDIA": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HDFCLIFE": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "DRREDDY": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "GRASIM": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "BRITANNIA": {
-      "Headlines": [
-        "Britannia Share Price Highlights: Britannia Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "EICHERMOT": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "UPL": {
-      "Headlines": [
-        "UPL Share Price Highlights: UPL Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HINDALCO": {
-      "Headlines": [
-        "Hindalco Share Price Highlights: Hindalco Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "TCS": {
-      "Headlines": [
-        "TCS Share Price Highlights: TCS Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "INFY": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
     "LT": {
       "Headlines": [
         "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-        "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-        "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History"
+        "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
+        "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History"
       ],
       "Positive": 1,
       "Negative": 0,
@@ -394,79 +439,18 @@
       "Score": 1.0,
       "Confidence": 100.0
     },
-    "ASIANPAINT": {
-      "Headlines": [],
+    "TITAN": {
+      "Headlines": [
+        "Titan Company Share Price Highlights: Titan Company Stock Price History"
+      ],
       "Positive": 0,
       "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HCLTECH": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
+      "Neutral": 1,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
     },
     "ULTRACEMCO": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "NESTLEIND": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "NTPC": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "JSWSTEEL": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "BAJAJFINSV": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "HEROMOTOCO": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "BAJAJ-AUTO": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -484,46 +468,6 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "BPCL": {
-      "Headlines": [
-        "BPCL Share Price Highlights: BPCL Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "SHREECEM": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "TITAN": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "WIPRO": {
-      "Headlines": [
-        "Wipro Share Price Highlights: Wipro Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
     "TECHM": {
       "Headlines": [],
       "Positive": 0,
@@ -533,7 +477,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "NIFTY 50": {
+    "WIPRO": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -542,7 +486,63 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
+    "ADANIPORTS": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "JSWSTEEL": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BRITANNIA": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BAJAJ-AUTO": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "HINDALCO": {
+      "Headlines": [
+        "Hindalco Share Price Highlights: Hindalco Stock Price History"
+      ],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
     "BANK NIFTY": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "NIFTY 50": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -570,43 +570,71 @@
       "Sentiment": "Bullish"
     },
     {
-      "Headline": "Nasdaq futures rise as investors return to battered AI stocks: Stock Market Live Updates",
+      "Headline": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
       "Sentiment": "Bullish"
     },
     {
-      "Headline": "India bonds slump as oil spike adds to RBI hike bets",
+      "Headline": "European shares gain on tech boost, Spain election optimism",
+      "Sentiment": "Bullish"
+    },
+    {
+      "Headline": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "HUL Share Price Live Updates: HUL Stock Price History",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
       "Sentiment": "Bearish"
     },
     {
-      "Headline": "Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month",
+      "Headline": "India\u2019s richest state said to file $1 billion utility IPO soon",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Eurozone bond yields rise as investors return to riskier assets, oil prices rebound",
+      "Headline": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
       "Sentiment": "Bullish"
     },
     {
-      "Headline": "Rupee rally takes a hit as AI trade revival dents shares, currency sees weekly dip",
-      "Sentiment": "Bullish"
-    },
-    {
-      "Headline": "Can SpaceX's AI ambitions drive further upside in its stock?",
+      "Headline": "Smallcap mutual funds score big with old-economy stock bets",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "RIL Share Price Live Updates: RIL Stock Price History",
+      "Headline": "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "India bonds decline ahead of fresh debt sale as elevated oil prices fan inflation worries",
-      "Sentiment": "Bearish"
-    },
-    {
-      "Headline": "Nvidia stock plunges 35% from record high: Is it a buying opportunity?",
+      "Headline": "ITC Share Price Live Updates: ITC Stock Price History",
       "Sentiment": "Neutral"
     },
     {
       "Headline": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -622,23 +650,15 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
       "Headline": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Hindalco Share Price Highlights: Hindalco Stock Price History",
+      "Headline": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Hero MotoCorp Share Price Highlights: Hero MotoCorp Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -646,15 +666,15 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
+      "Headline": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
+      "Headline": "Bajaj Finance Share Price Highlights: Bajaj Finance Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
+      "Headline": "RIL Share Price Highlights: RIL Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -662,23 +682,19 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
+      "Headline": "Hindalco Share Price Highlights: Hindalco Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "HUL Share Price Highlights: HUL Stock Price History",
+      "Headline": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
+      "Headline": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "BPCL Share Price Highlights: BPCL Stock Price History",
+      "Headline": "Titan Company Share Price Highlights: Titan Company Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -690,7 +706,11 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
+      "Headline": "Power Grid Share Price Highlights: Power Grid Stock Price History",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -698,27 +718,11 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "L&amp;T Share Price Highlights: L&amp;T Stock Price History",
+      "Headline": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "SBI Life Share Price Highlights: SBI Life Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "HDFC Life Share Price Highlights: HDFC Life Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Power Grid Share Price Highlights: Power Grid Stock Price History",
+      "Headline": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
       "Sentiment": "Neutral"
     },
     {
@@ -726,31 +730,27 @@
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History",
+      "Headline": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Wipro Share Price Highlights: Wipro Stock Price History",
+      "Headline": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Britannia Share Price Highlights: Britannia Stock Price History",
+      "Headline": "SBI Share Price Highlights: SBI Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
+      "Headline": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
+      "Headline": "SBI Life Share Price Highlights: SBI Life Stock Price History",
       "Sentiment": "Neutral"
     },
     {
-      "Headline": "Adani Ent Share Price Highlights: Adani Ent. Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
+      "Headline": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
       "Sentiment": "Neutral"
     }
   ]
