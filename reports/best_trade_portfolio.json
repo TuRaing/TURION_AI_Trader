@@ -1,15 +1,6 @@
 {
-  "Cash": 99555.95210006114,
-  "Position": {
-    "Name": "POWERGRID",
-    "Symbol": "POWERGRID.NS",
-    "Direction": "SELL",
-    "Entry Time": "2026-12-02 10:03:03",
-    "Entry Price": 268.75,
-    "Quantity": 1,
-    "Stop Loss": 269.815,
-    "Target": 266.62
-  },
+  "Cash": 99554.60142174545,
+  "Position": null,
   "Closed Trades": [
     {
       "Name": "ULTRACEMCO",
@@ -3766,6 +3757,20 @@
       "PnL": 13.5,
       "Cost": 5.84,
       "Net PnL": 7.66
+    },
+    {
+      "Name": "POWERGRID",
+      "Symbol": "POWERGRID.NS",
+      "Direction": "SELL",
+      "Entry Time": "2026-12-02 10:03:03",
+      "Entry Price": 268.75,
+      "Exit Time": "2026-12-02 10:34:55",
+      "Exit Price": 269.815,
+      "Quantity": 1,
+      "Exit Reason": "Stop Loss",
+      "PnL": -1.06,
+      "Cost": 0.29,
+      "Net PnL": -1.35
     }
   ]
 }
