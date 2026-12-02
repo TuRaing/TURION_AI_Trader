@@ -1,15 +1,6 @@
 {
-  "Cash": 99550.06929644615,
-  "Position": {
-    "Name": "ITC",
-    "Symbol": "ITC.NS",
-    "Direction": "SELL",
-    "Entry Time": "2026-12-02 12:39:59",
-    "Entry Price": 303.0,
-    "Quantity": 1,
-    "Stop Loss": 303.63,
-    "Target": 301.74
-  },
+  "Cash": 99549.84804962017,
+  "Position": null,
   "Closed Trades": [
     {
       "Name": "ULTRACEMCO",
@@ -3822,6 +3813,20 @@
       "PnL": -1.26,
       "Cost": 0.55,
       "Net PnL": -1.81
+    },
+    {
+      "Name": "ITC",
+      "Symbol": "ITC.NS",
+      "Direction": "SELL",
+      "Entry Time": "2026-12-02 12:39:59",
+      "Entry Price": 303.0,
+      "Exit Time": "2026-12-02 14:41:16",
+      "Exit Price": 302.8999938964844,
+      "Quantity": 1,
+      "Exit Reason": "Intraday Square-Off",
+      "PnL": 0.1,
+      "Cost": 0.32,
+      "Net PnL": -0.22
     }
   ]
 }
