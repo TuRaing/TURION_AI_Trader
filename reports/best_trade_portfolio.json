@@ -1,15 +1,6 @@
 {
-  "Cash": 99554.60142174545,
-  "Position": {
-    "Name": "HDFCBANK",
-    "Symbol": "HDFCBANK.NS",
-    "Direction": "SELL",
-    "Entry Time": "2026-12-02 10:39:56",
-    "Entry Price": 852.3,
-    "Quantity": 1,
-    "Stop Loss": 853.935,
-    "Target": 849.03
-  },
+  "Cash": 99552.06155173635,
+  "Position": null,
   "Closed Trades": [
     {
       "Name": "ULTRACEMCO",
@@ -3780,6 +3771,20 @@
       "PnL": -1.06,
       "Cost": 0.29,
       "Net PnL": -1.35
+    },
+    {
+      "Name": "HDFCBANK",
+      "Symbol": "HDFCBANK.NS",
+      "Direction": "SELL",
+      "Entry Time": "2026-12-02 10:39:56",
+      "Entry Price": 852.3,
+      "Exit Time": "2026-12-02 11:42:51",
+      "Exit Price": 853.935,
+      "Quantity": 1,
+      "Exit Reason": "Stop Loss",
+      "PnL": -1.63,
+      "Cost": 0.9,
+      "Net PnL": -2.54
     }
   ]
 }
