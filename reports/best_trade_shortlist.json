@@ -1,34 +1,34 @@
 {
-  "Generated At": "2026-12-03 02:24:31",
+  "Generated At": "2026-12-03 03:31:07",
   "Stocks": [
-    {
-      "Name": "TCS",
-      "Symbol": "TCS.NS",
-      "Price": NaN,
-      "Decision": "BUY",
-      "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": NaN,
-      "Candle Pattern": "No Pattern"
-    },
     {
       "Name": "HDFCBANK",
       "Symbol": "HDFCBANK.NS",
-      "Price": NaN,
+      "Price": 858.15,
+      "Decision": "BUY",
+      "Bias": "Bullish",
+      "Confidence": 80.0,
+      "ATR": 20.47,
+      "Candle Pattern": "Hammer"
+    },
+    {
+      "Name": "ICICIBANK",
+      "Symbol": "ICICIBANK.NS",
+      "Price": 1650.0,
       "Decision": "BUY",
       "Bias": "Bullish",
       "Confidence": 60.0,
-      "ATR": NaN,
-      "Candle Pattern": "No Pattern"
+      "ATR": 38.74,
+      "Candle Pattern": "Bullish Engulfing"
     },
     {
       "Name": "HINDUNILVR",
       "Symbol": "HINDUNILVR.NS",
-      "Price": NaN,
+      "Price": 2150.3,
       "Decision": "BUY",
       "Bias": "Bullish",
       "Confidence": 60.0,
-      "ATR": NaN,
+      "ATR": 51.24,
       "Candle Pattern": "No Pattern"
     },
     {
@@ -42,36 +42,36 @@
       "Candle Pattern": "No Pattern"
     },
     {
-      "Name": "AXISBANK",
-      "Symbol": "AXISBANK.NS",
-      "Price": NaN,
-      "Decision": "BUY",
-      "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": NaN,
-      "Candle Pattern": "No Pattern"
-    },
-    {
       "Name": "TATASTEEL",
       "Symbol": "TATASTEEL.NS",
-      "Price": NaN,
+      "Price": 161.4,
       "Decision": "SELL",
       "Bias": "Bearish",
       "Confidence": 60.0,
-      "ATR": NaN,
+      "ATR": 5.1,
+      "Candle Pattern": "No Pattern"
+    },
+    {
+      "Name": "ADANIENT",
+      "Symbol": "ADANIENT.NS",
+      "Price": 2610.0,
+      "Decision": "SELL",
+      "Bias": "Bearish",
+      "Confidence": 60.0,
+      "ATR": 72.32,
       "Candle Pattern": "No Pattern"
     }
   ],
   "Options": [
     {
-      "Name": "NIFTY 50",
+      "Name": "BANK NIFTY",
       "Bias": "Bullish",
       "Decision": "NO TRADE",
       "Confidence": 42.0,
       "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 42.0% is below the 60% threshold."
     },
     {
-      "Name": "BANK NIFTY",
+      "Name": "NIFTY 50",
       "Bias": "Bullish",
       "Decision": "NO TRADE",
       "Confidence": 28.0,
@@ -79,7 +79,7 @@
     }
   ],
   "News": {
-    "TCS": {
+    "HDFCBANK": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -88,7 +88,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "HDFCBANK": {
+    "ICICIBANK": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -115,15 +115,6 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "AXISBANK": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
     "TATASTEEL": {
       "Headlines": [],
       "Positive": 0,
@@ -142,25 +133,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "COALINDIA": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
     "SBILIFE": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "DIVISLAB": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -178,16 +151,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "RELIANCE": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "ICICIBANK": {
+    "TCS": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -197,17 +161,15 @@
       "Confidence": 0.0
     },
     "ITC": {
-      "Headlines": [
-        "ITC Share Price Highlights: ITC Stock Price History"
-      ],
+      "Headlines": [],
       "Positive": 0,
       "Negative": 0,
-      "Neutral": 1,
+      "Neutral": 0,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "BAJFINANCE": {
+    "AXISBANK": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -245,7 +207,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ONGC": {
+    "ULTRACEMCO": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -263,7 +225,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "BAJAJFINSV": {
+    "COALINDIA": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -272,7 +234,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "CIPLA": {
+    "DIVISLAB": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -317,6 +279,24 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
+    "TECHM": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "UPL": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
     "SHREECEM": {
       "Headlines": [],
       "Positive": 0,
@@ -326,7 +306,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "HINDALCO": {
+    "DRREDDY": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -335,7 +315,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "DRREDDY": {
+    "RELIANCE": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -362,7 +342,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "TITAN": {
+    "BAJFINANCE": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -371,7 +351,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ULTRACEMCO": {
+    "TITAN": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -398,18 +378,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "NTPC": {
-      "Headlines": [
-        "NTPC Share Price Live Updates: NTPC Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "M&M": {
+    "ONGC": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -418,7 +387,16 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ADANIPORTS": {
+    "NTPC": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BAJAJFINSV": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -428,6 +406,15 @@
       "Confidence": 0.0
     },
     "HDFCLIFE": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "CIPLA": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -456,24 +443,6 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "TECHM": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "UPL": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
     "BHARTIARTL": {
       "Headlines": [],
       "Positive": 0,
@@ -486,18 +455,37 @@
     "LT": {
       "Headlines": [
         "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+        "Warren Buffett: The investing genius who built a $1 trillion empire",
         "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
         "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
         "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu"
       ],
       "Positive": 2,
       "Negative": 0,
-      "Neutral": 2,
+      "Neutral": 3,
       "Sentiment": "Bullish",
       "Score": 1.0,
       "Confidence": 100.0
     },
     "ASIANPAINT": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "M&M": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "ADANIPORTS": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -524,7 +512,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "NIFTY 50": {
+    "HINDALCO": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -534,6 +522,15 @@
       "Confidence": 0.0
     },
     "BANK NIFTY": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "NIFTY 50": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -561,8 +558,20 @@
       "Sentiment": "Bullish"
     },
     {
+      "Headline": "Warren Buffett: The investing genius who built a $1 trillion empire",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Gold eases after rally as focus shifts to US payrolls report",
+      "Sentiment": "Bullish"
+    },
+    {
       "Headline": "Dollar climbs as traders bet on US growth, interest rate hikes",
       "Sentiment": "Bullish"
+    },
+    {
+      "Headline": "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+      "Sentiment": "Neutral"
     },
     {
       "Headline": "Global Market Today: Asian stocks post modest gains, oil advances",
@@ -730,18 +739,6 @@
     },
     {
       "Headline": "HUL Share Price Live Updates: HUL Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "ITC Share Price Highlights: ITC Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "NTPC Share Price Live Updates: NTPC Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
       "Sentiment": "Neutral"
     }
   ]
