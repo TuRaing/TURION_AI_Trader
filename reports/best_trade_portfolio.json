@@ -1,15 +1,6 @@
 {
-  "Cash": 99543.75871127493,
-  "Position": {
-    "Name": "KOTAKBANK",
-    "Symbol": "KOTAKBANK.NS",
-    "Direction": "BUY",
-    "Entry Time": "2026-12-04 10:48:57",
-    "Entry Price": 532.1,
-    "Quantity": 1,
-    "Stop Loss": 527.39,
-    "Target": 541.52
-  },
+  "Cash": 99540.34626940983,
+  "Position": null,
   "Closed Trades": [
     {
       "Name": "ULTRACEMCO",
@@ -3892,6 +3883,20 @@
       "PnL": 22.14,
       "Cost": 1.53,
       "Net PnL": 20.61
+    },
+    {
+      "Name": "KOTAKBANK",
+      "Symbol": "KOTAKBANK.NS",
+      "Direction": "BUY",
+      "Entry Time": "2026-12-04 10:48:57",
+      "Entry Price": 532.1,
+      "Exit Time": "2026-12-04 14:41:17",
+      "Exit Price": 529.25,
+      "Quantity": 1,
+      "Exit Reason": "Intraday Square-Off",
+      "PnL": -2.85,
+      "Cost": 0.56,
+      "Net PnL": -3.41
     }
   ]
 }
