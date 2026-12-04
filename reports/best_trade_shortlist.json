@@ -1,10 +1,10 @@
 {
-  "Generated At": "2026-12-04 04:21:53",
+  "Generated At": "2026-12-04 05:00:41",
   "Stocks": [
     {
       "Name": "HINDUNILVR",
       "Symbol": "HINDUNILVR.NS",
-      "Price": 2191.3,
+      "Price": 2193.1,
       "Decision": "BUY",
       "Bias": "Bullish",
       "Confidence": 60.0,
@@ -14,51 +14,41 @@
     {
       "Name": "KOTAKBANK",
       "Symbol": "KOTAKBANK.NS",
-      "Price": 518.8,
+      "Price": 528.5,
       "Decision": "BUY",
       "Bias": "Bullish",
       "Confidence": 60.0,
-      "ATR": 11.13,
+      "ATR": 12.08,
       "Candle Pattern": "No Pattern"
-    },
-    {
-      "Name": "AXISBANK",
-      "Symbol": "AXISBANK.NS",
-      "Price": 1416.8,
-      "Decision": "BUY",
-      "Bias": "Bullish",
-      "Confidence": 60.0,
-      "ATR": 35.66,
-      "Candle Pattern": "Hammer"
     },
     {
       "Name": "TITAN",
       "Symbol": "TITAN.NS",
-      "Price": 4594.3,
+      "Price": 4584.4,
       "Decision": "SELL",
       "Bias": "Bearish",
       "Confidence": 60.0,
-      "ATR": 117.02,
+      "ATR": 117.96,
       "Candle Pattern": "Bearish Engulfing"
     },
     {
       "Name": "TATASTEEL",
       "Symbol": "TATASTEEL.NS",
-      "Price": 159.68,
+      "Price": 159.89,
       "Decision": "SELL",
       "Bias": "Bearish",
       "Confidence": 60.0,
-      "ATR": 5.05,
+      "ATR": 5.08,
       "Candle Pattern": "No Pattern"
     },
     {
       "Name": "ADANIENT",
       "Symbol": "ADANIENT.NS",
-      "Price": 2619.3,
+      "Price": 2605.2,
       "Decision": "SELL",
       "Bias": "Bearish",
       "Confidence": 60.0,
-      "ATR": 70.71,
+      "ATR": 71.14,
       "Candle Pattern": "No Pattern"
     }
   ],
@@ -67,15 +57,15 @@
       "Name": "BANK NIFTY",
       "Bias": "Bullish",
       "Decision": "NO TRADE",
-      "Confidence": 14.0,
-      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 14.0% is below the 60% threshold."
+      "Confidence": 28.0,
+      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 28.0% is below the 60% threshold."
     },
     {
       "Name": "NIFTY 50",
-      "Bias": "Neutral",
+      "Bias": "Bullish",
       "Decision": "NO TRADE",
-      "Confidence": 0.0,
-      "Reason": "Index price action is Neutral - no directional bias to trade."
+      "Confidence": 14.0,
+      "Reason": "Price action Bullish only - option chain data unavailable (NSE blocked this network (datacenter IP) or request failed). Confidence 14.0% is below the 60% threshold."
     }
   ],
   "News": {
@@ -89,15 +79,6 @@
       "Confidence": 0.0
     },
     "KOTAKBANK": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "AXISBANK": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -133,22 +114,11 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "DIVISLAB": {
+    "TCS": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
       "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "TCS": {
-      "Headlines": [
-        "TCS Share Price Highlights: TCS Stock Price History"
-      ],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 1,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -171,6 +141,28 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
+    "ITC": {
+      "Headlines": [
+        "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+        "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
+        "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm"
+      ],
+      "Positive": 1,
+      "Negative": 2,
+      "Neutral": 0,
+      "Sentiment": "Bearish",
+      "Score": -0.33,
+      "Confidence": 33.3
+    },
+    "AXISBANK": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
     "MARUTI": {
       "Headlines": [
         "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History"
@@ -178,6 +170,15 @@
       "Positive": 0,
       "Negative": 0,
       "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "ULTRACEMCO": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -225,6 +226,15 @@
       "Positive": 0,
       "Negative": 0,
       "Neutral": 1,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "DIVISLAB": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -277,10 +287,12 @@
       "Confidence": 0.0
     },
     "RELIANCE": {
-      "Headlines": [],
+      "Headlines": [
+        "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2"
+      ],
       "Positive": 0,
       "Negative": 0,
-      "Neutral": 0,
+      "Neutral": 1,
       "Sentiment": "Neutral",
       "Score": 0.0,
       "Confidence": 0.0
@@ -294,20 +306,20 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ITC": {
+    "LT": {
       "Headlines": [
-        "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-        "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
-        "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm"
+        "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+        "Max Healthcare among 6 stocks showing White Marubozu Pattern",
+        "Coal India Share Price Highlights: Coal India Ltd Stock Price History"
       ],
       "Positive": 1,
-      "Negative": 2,
-      "Neutral": 0,
-      "Sentiment": "Bearish",
-      "Score": -0.33,
-      "Confidence": 33.3
+      "Negative": 0,
+      "Neutral": 2,
+      "Sentiment": "Bullish",
+      "Score": 1.0,
+      "Confidence": 100.0
     },
-    "BHARTIARTL": {
+    "BAJFINANCE": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -352,16 +364,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "ADANIPORTS": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "JSWSTEEL": {
+    "BAJAJFINSV": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -371,15 +374,6 @@
       "Confidence": 0.0
     },
     "HDFCLIFE": {
-      "Headlines": [],
-      "Positive": 0,
-      "Negative": 0,
-      "Neutral": 0,
-      "Sentiment": "Neutral",
-      "Score": 0.0,
-      "Confidence": 0.0
-    },
-    "BRITANNIA": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -451,21 +445,7 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "LT": {
-      "Headlines": [
-        "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
-        "Max Healthcare among 6 stocks showing White Marubozu Pattern",
-        "Coal India Share Price Highlights: Coal India Ltd Stock Price History",
-        "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History"
-      ],
-      "Positive": 1,
-      "Negative": 0,
-      "Neutral": 3,
-      "Sentiment": "Bullish",
-      "Score": 1.0,
-      "Confidence": 100.0
-    },
-    "BAJFINANCE": {
+    "BHARTIARTL": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -501,7 +481,16 @@
       "Score": 0.0,
       "Confidence": 0.0
     },
-    "BAJAJFINSV": {
+    "ADANIPORTS": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "JSWSTEEL": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -511,6 +500,15 @@
       "Confidence": 0.0
     },
     "DRREDDY": {
+      "Headlines": [],
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 0,
+      "Sentiment": "Neutral",
+      "Score": 0.0,
+      "Confidence": 0.0
+    },
+    "BRITANNIA": {
       "Headlines": [],
       "Positive": 0,
       "Negative": 0,
@@ -556,6 +554,18 @@
       "Sentiment": "Bullish"
     },
     {
+      "Headline": "Rupee inches higher, forward premiums dip amid competing bets on RBI rate verdict",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
+      "Sentiment": "Neutral"
+    },
+    {
+      "Headline": "India bonds slip as market braces for pivotal RBI verdict",
+      "Sentiment": "Neutral"
+    },
+    {
       "Headline": "Max Healthcare among 6 stocks showing White Marubozu Pattern",
       "Sentiment": "Neutral"
     },
@@ -592,7 +602,7 @@
       "Sentiment": "Bearish"
     },
     {
-      "Headline": "Stock Market Live Updates: Sensex rises 50 pts ahead of RBI MPC decision, Nifty below 25,650; IT stocks rally",
+      "Headline": "Stock Market Live Updates: Sensex rises 200 points, Nifty below 25,650; RBI raises repo rate by 50 bps",
       "Sentiment": "Bullish"
     },
     {
@@ -725,18 +735,6 @@
     },
     {
       "Headline": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History",
-      "Sentiment": "Neutral"
-    },
-    {
-      "Headline": "TCS Share Price Highlights: TCS Stock Price History",
       "Sentiment": "Neutral"
     }
   ]
