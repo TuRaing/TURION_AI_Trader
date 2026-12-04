@@ -1,15 +1,6 @@
 {
-  "Cash": 99530.38755015998,
-  "Position": {
-    "Name": "AXISBANK",
-    "Symbol": "AXISBANK.NS",
-    "Direction": "BUY",
-    "Entry Time": "2026-12-04 10:01:42",
-    "Entry Price": 1421.9,
-    "Quantity": 1,
-    "Stop Loss": 1416.17,
-    "Target": 1433.3600000000001
-  },
+  "Cash": 99523.15336195617,
+  "Position": null,
   "Closed Trades": [
     {
       "Name": "ULTRACEMCO",
@@ -3864,6 +3855,20 @@
       "PnL": -1.4,
       "Cost": 2.29,
       "Net PnL": -3.69
+    },
+    {
+      "Name": "AXISBANK",
+      "Symbol": "AXISBANK.NS",
+      "Direction": "BUY",
+      "Entry Time": "2026-12-04 10:01:42",
+      "Entry Price": 1421.9,
+      "Exit Time": "2026-12-04 10:04:03",
+      "Exit Price": 1416.17,
+      "Quantity": 1,
+      "Exit Reason": "Stop Loss",
+      "PnL": -5.73,
+      "Cost": 1.5,
+      "Net PnL": -7.23
     }
   ]
 }
